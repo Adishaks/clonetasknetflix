@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone - TV Shows</title>
+  <!--FAVICONS-->
+  <link rel="shortcut icon" href="./media/netlog.png" type="image/x-icon">
+
+  <!--BOOSTRAP CDN-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+  <!--FONT AWESOME-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!--GOOGLE FONT-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold text-danger" href="index.html">NETFLIX</a>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tvshows.html">TV Shows</a></li>
+          <li class="nav-item"><a class="nav-link" href="movies.html">Movies</a></li>
+          <li class="nav-item"><a class="nav-link" href="newpopular.html">New & Popular</a></li>
+        </ul>
+        <a class="btn btn-outline-light btn-sm" href="login.html">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+  <!--tv shows (cards)-->
+  <div id="tvshows">
+    <div class="container py-5">
+      <h1 class="text-center fw-bold">TV Shows</h1>
+
+      <div class="row mt-5">
+
+
+        <div class="col-md-4 col-sm-12">
+          <div class="card bg-dark text-white m-2 " style="width: 100%;">
+            <img height="500px"
+              src="https://preview.redd.it/movies-everyone-else-saw-except-you-i-have-never-seen-any-v0-agfn7r9qa09f1.jpeg?width=1080&crop=smart&auto=webp&s=b8514304f1b6bd29486b9c320c60d768f3da98f7"
+              alt="...">
+            <div class="card-body text-center">
+              <h5 class="card-title">English Movies</h5>
+              <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a href="play.html"
+                  class="btn btn-danger btn-sm">Play</a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-4 col-sm-12">
+          <div class="card bg-dark text-white m-2" style="width: 100%;">
+            <img height="500px" src="https://spartanshield.org/wp-content/uploads/2022/10/top-10-movies-atharv-1.png"
+              alt="...">
+            <div class="card-body text-center">
+              <h5 class="card-title">Hindi Movies</h5>
+              <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a href="play.html"
+                  class="btn btn-danger btn-sm">Play</a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-4 col-sm-12">
+          <div class="card bg-dark text-white m-2" style="width: 100%;">
+            <img height="500px" src="https://i.redd.it/9226ixj2mhad1.jpeg" alt="...">
+            <div class="card-body text-center">
+              <h5 class="card-title">Malayalam Movies</h5>
+              <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a href="play.html"
+                  class="btn btn-danger btn-sm">Play</a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-4 col-sm-12">
+          <div class="card bg-dark text-white m-2" style="width: 100%;">
+            <img height="500px"
+              src="https://preview.redd.it/my-favourite-top-20-tamil-movies-2024-v0-sa8fafucls9e1.jpeg?auto=webp&s=bae638314284fb5a20713124eb655ee74c23c0b5"
+              alt="...">
+            <div class="card-body text-center">
+              <h5 class="card-title">Tamil Movies</h5>
+              <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a href="play.html"
+                  class="btn btn-danger btn-sm">Play</a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-4 col-sm-12">
+          <div class="card bg-dark text-white m-2" style="width: 100%;">
+            <img height="500px" src="https://miro.medium.com/v2/resize:fit:1400/1*trSuFt072mxUQKPAwkIQ7Q.png"
+              class="card-img-top" alt="...">
+            <div class="card-body text-center">
+              <h5 class="card-title">C-Dramas</h5>
+              <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a href="play.html"
+                  class="btn btn-danger btn-sm">Play</a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-4 col-sm-12">
+          <div class="card bg-dark text-white m-2" style="width: 100%;">
+            <img height="500px"
+              src="https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/671ef4fedaddcc001dc4910e.jpg"
+              class="card-img-top" alt="...">
+            <div class="card-body text-center">
+              <h5 class="card-title">K-Dramas</h5>
+              <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a href="play.html"
+                  class="btn btn-danger btn-sm">Play</a></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <footer class="bg-dark text-center text-muted py-3 mt-4">
+    <p>© 2025 Netflix Clone | Made for Practice Only</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

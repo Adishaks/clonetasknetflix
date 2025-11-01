@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone - Home</title>
+
+    <!--FAVICONS-->
+    <link rel="shortcut icon" href="./media/netlog.png" type="image/x-icon">
+
+    <!--BOOSTRAP CDN-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+    <!--FONT AWESOME-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!--GOOGLE FONT-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-danger" href="index.html">NETFLIX</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tvshows.html">TV Shows</a></li>
+                    <li class="nav-item"><a class="nav-link" href="movies.html">Movies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="newpopular.html">New & Popular</a></li>
+                </ul>
+                <a class="btn btn-outline-light btn-sm" href="login.html">Sign In</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 🎥 Video Banner -->
+    <section class="video-section">
+        <video autoplay muted loop>
+            <source src="./images/v3.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+
+        <div class="video-controls">
+            <button class="btn btn-danger"><i class="fa-solid fa-play"></i> Play</button>
+            <button class="btn btn-light text-dark"><i class="fa-solid fa-stop"></i> Stop</button>
+        </div>
+    </section>
+
+
+
+    <!-- New & Popular Cards -->
+    <div class="container pb-5 mt-5">
+        <div class="row g-4">
+
+
+
+            <!--wrapper-->
+            <div class="movie-slider mt-5">
+                <h1 class="text-center text-white mb-5">Trailer</h1>
+                <div class="movie-track">
+                    <img src="./images/I1.jpeg" alt="1">
+                    <img src="./images/I2.jpeg" alt="2">
+                    <img src="./images/I3.jpeg" alt="3">
+                    <img src="./images/I4.jpeg" alt="4">
+                    <img src="./images/I5.jpeg" alt="5">
+                    <!-- Duplicate images for infinite looping -->
+                    <img src="./images/I1.jpeg" alt="1">
+                    <img src="./images/I2.jpeg" alt="2">
+                    <img src="./images/I3.jpeg" alt="3">
+                    <img src="./images/I4.jpeg" alt="4">
+                    <img src="./images/I5.jpeg" alt="5">
+                </div>
+            </div>
+
+
+            <!-- trends -->
+            <h5 class="text-center text-white mb-5">Movies</h5>
+
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow-sm">
+                    <img src="./images/I1.jpeg" class="card-img-top" alt="new1" height="190px">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Movies1</h5>
+                        <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a
+                                href="play.html" class="btn btn-danger ">Play</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow-sm">
+                    <img src="./images/I2.jpeg" class="card-img-top" alt="new1" height="190px">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Movies1</h5>
+                        <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a
+                                href="play.html" class="btn btn-danger ">Play</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow-sm">
+                    <img src="./images/I3.jpeg" class="card-img-top" alt="new1" height="190px">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Movies1</h5>
+                        <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a
+                                href="play.html" class="btn btn-danger ">Play</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow-sm">
+                    <img src="./images/I5.jpeg" class="card-img-top" alt="new1" height="190px">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Movies1</h5>
+                        <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a
+                                href="play.html" class="btn btn-danger ">Play</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow-sm">
+                    <img src="./images/I6.jpg" class="card-img-top" alt="new1" height="190px">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Movies1</h5>
+                        <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a
+                                href="play.html" class="btn btn-danger ">Play</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow-sm">
+                    <img src="./images/I7.jpeg" class="card-img-top" alt="new1" height="190px">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Movies1</h5>
+                        <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a
+                                href="play.html" class="btn btn-danger ">Play</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow-sm">
+                    <img src="./images/I8.jpeg" class="card-img-top" alt="new1" height="190px">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Movies1</h5>
+                        <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a
+                                href="play.html" class="btn btn-danger ">Play</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow-sm">
+                    <img src="./images/I9.jpeg" class="card-img-top" alt="new1" height="190px">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Movies1</h5>
+                        <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a
+                                href="play.html" class="btn btn-danger ">Play</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card bg-dark text-white shadow-sm">
+                    <img src="./images/I11.jpg" class="card-img-top" alt="new1" height="250px">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Movies1</h5>
+                        <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#new1"> <a
+                                href="play.html" class="btn btn-danger ">Play</a></button>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+
+
+    <!-- Footer -->
+    <footer class="bg-dark text-center  py-3 mt-4">
+        <p>© 2025 Netflix Clone | Made for Bootstrap</p>
+    </footer>
+
+</body>
+
+</html>

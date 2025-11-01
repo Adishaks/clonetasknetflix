@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone - Home</title>
+
+  <!--FAVICONS-->
+  <link rel="shortcut icon" href="./media/netlog.png" type="image/x-icon">
+
+  <!--BOOSTRAP CDN-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+  <!--FONT AWESOME-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!--GOOGLE FONT-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold text-danger" href="index.html">NETFLIX</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="tvshows.html">TV Shows</a></li>
+          <li class="nav-item"><a class="nav-link" href="movies.html">Movies</a></li>
+          <li class="nav-item"><a class="nav-link" href="newpopular.html">New & Popular</a></li>
+        </ul>
+        <a class="btn btn-outline-light btn-sm" href="login.html">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+
+  <div class="">
+    <div id="carouselExample" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item">
+          <img src="./images/mainpic.jpg" height="700px" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./images/mainpic2.jpg" height="700px" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item active">
+          <img src="./images/c1.jpg" height="700px" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./images/c2.jpg" height="700px" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./images/c3.jpg" height="700px" class="d-block w-100" alt="...">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- New & Popular Cards -->
+  <div class="container pb-5 mt-5">
+    <h1 class="text-center text-white mb-5">New & Popular</h1>
+    <div class="row g-4">
+
+
+
+      <!--wrapper-->
+      <div class="movie-slider mt-5">
+        <h5 class=" text-white mb-5">English Movies</h5>
+        <div class="movie-track">
+          <img src="./images/e1.avif" alt="1">
+          <img src="./images/e2.jpg" alt="2">
+          <img src="./images/e3.jpg" alt="3">
+          <img src="./images/e4.jpg" alt="4">
+          <img src="./images/e5.jpg" alt="5">
+          <!-- Duplicate images for infinite looping -->
+          <img src="./images/e6.jpg" alt="1">
+          <img src="./images/e1.avif" alt="2">
+          <img src="./images/e2.jpg" alt="3">
+          <img src="./images/e3.jpg" alt="4">
+          <img src="./images/e4.jpg" alt="5">
+        </div>
+      </div>
+
+      <!--wrapper-->
+      <div class="movie-slider mt-5">
+        <h5 class=" text-white mb-5">Malayalam Movies</h5>
+        <div class="movie-track">
+          <img src="./images/m1.jpg" alt="1">
+          <img src="./images/m2.jpg" alt="2">
+          <img src="./images/m3.jpg" alt="3">
+          <img src="./images/m4.jpg" alt="4">
+          <img src="./images/m5.jpg" alt="5">
+          <!-- Duplicate images for infinite looping -->
+          <img src="./images/m1.jpg" alt="1">
+          <img src="./images/m2.jpg" alt="2">
+          <img src="./images/m3.jpg" alt="3">
+          <img src="./images/m4.jpg" alt="4">
+          <img src="./images/m5.jpg" alt="5">
+        </div>
+      </div>
+
+      <!--wrapper-->
+      <div class="movie-slider mt-5">
+        <h5 class=" text-white mb-5">Hindi Movies</h5>
+        <div class="movie-track">
+          <img src="./images/h1.jpg" alt="1">
+          <img src="./images/h2.jpg" alt="2">
+          <img src="./images/h3.jpg" alt="3">
+          <img src="./images/h5.webp" alt="4">
+          <img src="./images/h4.jpg" alt="5">
+          <!-- Duplicate images for infinite looping -->
+          <img src="./images/h1.jpg" alt="1">
+          <img src="./images/h2.jpg" alt="2">
+          <img src="./images/h3.jpg" alt="3">
+          <img src="./images/h5.webp" alt="4">
+          <img src="./images/h4.jpg" alt="5">
+        </div>
+      </div>
+
+      <!--wrapper-->
+      <div class="movie-slider mt-5">
+        <h5 class=" text-white mb-5">Tamil Movies</h5>
+        <div class="movie-track">
+          <img src="./images/t1.jpg" alt="1">
+          <img src="./images/t2.webp" alt="2">
+          <img src="./images/t3.jpg" alt="3">
+          <img src="./images/t4.jpg" alt="4">
+          <img src="./images/t5.cms" alt="5">
+          <!-- Duplicate images for infinite looping -->
+          <img src="./images/t1.jpg" alt="1">
+          <img src="./images/t2.webp" alt="2">
+          <img src="./images/t3.jpg" alt="3">
+          <img src="./images/t4.jpg" alt="4">
+          <img src="./images/t5.cms" alt="5">
+        </div>
+      </div>
+
+      <!--wrapper-->
+      <div class="movie-slider mt-5">
+        <h5 class=" text-white mb-5">C-Dramas</h5>
+        <div class="movie-track">
+          <img src="./images/cd1.webp" alt="1">
+          <img src="./images/cd2.jpg" alt="2">
+          <img src="./images/cd3.jpg" alt="3">
+          <img src="./images/cd4.jpg" alt="4">
+          <img src="./images/cd5.jpg" alt="5">
+          <!-- Duplicate images for infinite looping -->
+          <img src="./images/cd1.webp" alt="1">
+          <img src="./images/cd2.jpg" alt="2">
+          <img src="./images/cd3.jpg" alt="3">
+          <img src="./images/cd4.jpg" alt="4">
+          <img src="./images/cd5.jpg" alt="5">
+        </div>
+      </div>
+
+      <!--wrapper-->
+      <div class="movie-slider mt-5">
+        <h5 class=" text-white mb-5">K-Dramas</h5>
+        <div class="movie-track">
+          <img src="./images/kd1.jpg" alt="1">
+          <img src="./images/kd2.webp" alt="2">
+          <img src="./images/kd3.jpg" alt="3">
+          <img src="./images/kd4.jpg" alt="4">
+          <img src="./images/kd5.jpg" alt="5">
+          <!-- Duplicate images for infinite looping -->
+          <img src="./images/kd1.jpg" alt="1">
+          <img src="./images/kd2.webp" alt="2">
+          <img src="./images/kd3.jpg" alt="3">
+          <img src="./images/kd4.jpg" alt="4">
+          <img src="./images/kd5.jpg" alt="5">
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+
+
+
+
+  <!-- Footer -->
+  <footer class="bg-dark text-center  py-3 mt-4">
+    <p>© 2025 Netflix Clone | Made for Bootstrap</p>
+  </footer>
+
+</body>
+
+</html>
